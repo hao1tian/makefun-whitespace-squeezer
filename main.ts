@@ -78,7 +78,7 @@ function main(): void {
     }
   }
   if (inputName === null) {
-    // No input file: produce an empty output and exit 0.
+    // No input file in the directory: produce an empty output and exit 0.
     mkdirSync(OUTPUT_DIR, { recursive: true });
     writeFileSync(join(OUTPUT_DIR, 'empty.out'), Buffer.alloc(0));
     return;
